@@ -1,6 +1,4 @@
-# TrueNAS TimeMachine Backup
-
-> Very specific, very important details...
+Note: This was written for TrueNAS Core, but the menus are different in TrueNAS Scale.
 
 ## The Dataset, ACLs, & SMB Params Matter!
 
