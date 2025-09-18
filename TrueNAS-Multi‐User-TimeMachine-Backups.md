@@ -170,3 +170,7 @@ If this fails it will prompt you for a password again with no useful information
 ## Congrats!
 
 You've probably just accomplished in 20 minutes what most people haven't been able to figure out for the last 20 years. It had me stumped that long.
+
+## References
+
+- https://support.apple.com/guide/mac-help/back-up-to-a-shared-folder-mchl31533145/mac
