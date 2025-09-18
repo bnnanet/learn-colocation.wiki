@@ -23,7 +23,7 @@ It's also important that use use a **Dataset**, and **not a folder** within a da
 3. Create a `<your-computer-name>` user with `tm_users` _Aux Group_ & _Samba Auth_ \
    (you can then delete the junk user)
 4. Create a `TimeMachineBackups` **Dataset** with **Full Control** to `tm_users`
-5. Create a **Multi-user Time Machine` SMB Share at the **Dataset's root**
+5. Create a `Multi-user Time Machine` SMB Share at the **Dataset's root**
 
 You can add **additional users** for each machine that should be backed up, but they must be part of the `tm_users` group.
 
