@@ -1,0 +1,35 @@
+The top-level dataset has the same name as the pool (e.g. `tank1` or `pool1`).
+
+# Manage
+
+```sh
+zfs create tank1/Foo
+zfs snapshot tank1/Foo@daily-2020-12-31
+
+zfs destroy tank1/Foo
+zfs destroy -r tank1/Foo
+```
+
+- `-r` is recursive to snapshots and child datasets
+
+```sh
+ssh 'zfs send -w tank1/Foo@daily-2020-12-31' | zfs receive -F tank1/Foo
+```
+
+- `-w` decrypts on send
+- `-F` recursively overwrites the dataset and its children
+
+# View Dataset Stats
+
+```sh
+sudo zfs list
+sudo zfs list -o compressratio,written,used,logicalused,available,quota,refquota -p
+```
+
+```sh
+sudo zfs get all tank1
+sudo zfs get compressratio,written,used,logicalused,available,quota,refquota -p tank1
+sudo zfs get compressratio,written,used,logicalused,available,quota,refquota -p tank1/Foo
+```
+
+- `-p` for raw values (bytes rather that GB, etc)
