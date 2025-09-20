@@ -33,3 +33,8 @@ sudo zfs get compressratio,written,used,logicalused,available,quota,refquota -p 
 ```
 
 - `-p` for raw values (bytes rather that GB, etc)
+
+# With SMB / Windows
+
+- Set "Snapshot Directory" to "Invisible" for use with "Shadow Copies"
+  - <https://www.truenas.com/community/threads/shadow-copies-visibility-in-windows-and-dataset-settings.116205/>
