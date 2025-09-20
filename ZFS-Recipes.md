@@ -38,3 +38,12 @@ sudo zfs get compressratio,written,used,logicalused,available,quota,refquota -p 
 
 - Set "Snapshot Directory" to "Invisible" for use with "Shadow Copies"
   - <https://www.truenas.com/community/threads/shadow-copies-visibility-in-windows-and-dataset-settings.116205/>
+
+# Compression Speed Tests
+
+- `zstd` is better for moderate compression than `lz4`
+- `zstd` beats out `lz4` for compression, across the board
+- `zstd-4` (and lower) beat the speed of `lz4-4`
+- `lz4-1` vastly beats the speed of `zstd-1` (not sure about of `zstd-fast`)
+
+See <https://indico.fnal.gov/event/16264/contributions/36466/attachments/22610/28037/Zstd__LZ4.pdf>
