@@ -41,6 +41,12 @@ sudo zfs get compressratio,written,used,logicalused,available,quota,refquota -p 
 
 # Compression Speed Tests
 
+> Any block being compressed must be no larger than 7/8 of its original size after compression, otherwise the compression will not be considered worthwhile and the block saved uncompressed.
+> 
+> \- https://manpages.debian.org/unstable/zfsutils-linux/zfsprops.8.en.html#compression
+
+- `zle` will compress a few GB out of a few TB of mostly media files \
+  (presumably due to leading and trailing sparse metadata)
 - `zstd` is better for moderate compression than `lz4`
 - `zstd` beats out `lz4` for compression, across the board
 - `zstd-4` (and lower) beat the speed of `lz4-4`
