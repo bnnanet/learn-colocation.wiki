@@ -47,7 +47,8 @@ sudo zfs get compressratio,written,used,logicalused,available,quota,refquota -p 
 
 - even `zle` will compress a few GB out of a few TB of mostly (already-compressed) media files \
   (presumably due to leading and trailing sparse metadata)
-- `zstd` is better for moderate compression than `lz4`
+- `zstd` is better for moderate compression than `lz4` \
+  (it also performs about 0.1% or 1/1000 better than `zle` alone for compressed media files)
 - `zstd` beats out `lz4` for compression, across the board
 - `zstd-4` (and lower) beat the speed of `lz4-4`
 - `lz4-1` vastly beats* the speed of `zstd-1` (not sure about of `zstd-fast`)
