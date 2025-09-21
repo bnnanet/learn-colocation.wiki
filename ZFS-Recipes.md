@@ -45,7 +45,7 @@ sudo zfs get compressratio,written,used,logicalused,available,quota,refquota -p 
 > 
 > \- https://manpages.debian.org/unstable/zfsutils-linux/zfsprops.8.en.html#compression
 
-- `zle` will compress a few GB out of a few TB of mostly media files \
+- even `zle` will compress a few GB out of a few TB of mostly (already-compressed) media files \
   (presumably due to leading and trailing sparse metadata)
 - `zstd` is better for moderate compression than `lz4`
 - `zstd` beats out `lz4` for compression, across the board
