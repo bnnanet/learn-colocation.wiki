@@ -24,6 +24,8 @@ ssh 'zfs send -w tank1/Foo@daily-2020-12-31' | zfs receive -F tank1/Foo
 ```sh
 sudo zfs list
 sudo zfs list -o compressratio,written,used,logicalused,available,quota,refquota -p
+
+sudo zfs list -o name,compression,recordsize,casesensitivity,exec,acltype,aclmode | grep tank1/Foo/
 ```
 
 ```sh
