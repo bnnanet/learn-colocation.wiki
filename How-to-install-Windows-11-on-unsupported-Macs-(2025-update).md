@@ -1,5 +1,8 @@
 Because end-of-life Mac hardware is cheap, and really, _really_ good for the price.
 
+Test with
+- 2015 MacBook Pro
+
 ## How to Install via Bootcamp and skip requirements
 
 0. Update to the latest supported macOS (Monterey)
@@ -24,6 +27,8 @@ Because end-of-life Mac hardware is cheap, and really, _really_ good for the pri
 5. Double-click the ISO file and run `setup.exe`
 
 ## Trackpad Support
+
+### 2015 MacBook Pro
 
 The You'll need Trackpad++ in order to get _Natural Scroll_ and gesture support: \
 (the _FlipFlopScrollWheel_ registry tweak won't work)
