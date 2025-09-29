@@ -1,6 +1,6 @@
 Because end-of-life Mac hardware is cheap, and really, _really_ good for the price.
 
-## Install via Windows 10 Bootcamp, skipping requirements
+## How to Install via Bootcamp and skip requirements
 
 0. Update to the latest supported macOS (Monterey)
 1. Download the Windows 10 ISO (likely named similar to `Win10_22H2_English_x64v1.iso`)
