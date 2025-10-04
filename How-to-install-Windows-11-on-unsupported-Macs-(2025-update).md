@@ -7,7 +7,7 @@ Test with
 
 0. Update to the latest supported macOS (Monterey)
 1. Download the Windows 10 ISO (likely named similar to `Win10_22H2_English_x64v1.iso`)
-  - <https://www.microsoft.com/en-us/software-download/windows10ISO>
+   - <https://www.microsoft.com/en-us/software-download/windows10ISO>
 2. Install Windows 10 through Bootcamp
 3. Create a "Lab Config" in the newly installed Windows 10 registry that ignores TPM, Secure Boot, and other Windows 11 "requirements". \
    **Important**: This must entered in `cmd.exe` _Run as Administrator_
@@ -22,8 +22,8 @@ Test with
    ```
    If you read without letting your eyes glaze over from the slashes, you can see what each command does.
 4. "Download Windows 11 Disk Image (ISO) for x64 devices" on the Windows 10 installation
-  - <https://www.microsoft.com/en-us/software-download/windows11> \
-    `Win11_24H2_English_x64.iso`
+   - <https://www.microsoft.com/en-us/software-download/windows11> \
+     `Win11_24H2_English_x64.iso`
 5. Double-click the ISO file and run `setup.exe`
 
 ## Trackpad Support
