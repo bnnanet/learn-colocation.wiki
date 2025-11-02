@@ -14,3 +14,13 @@ Import-Csv ./users.csv | ForEach-Object {
               -Path "OU=Users,DC=domain,DC=local"
 }
 ```
+
+```pwsh
+# don't read password
+#$pass = ConvertTo-SecureString 'the-password' -AsPlainText -Force
+$pass = Read-Host 'Account Password' -AsSecureString
+$cred = New-Object System.Management.Automation.PSCredential('username', $pass)
+
+# read password
+New-SmbMapping -LocalPath G: -RemotePath \\fs1.bnna.net\Thing-Share -TcpPort 44580 -Persistent $true -Credential $cred
+```
