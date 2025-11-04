@@ -32,6 +32,26 @@ The **Home Folder** / Home Directory setting is NOT what you think - it's a lega
 What you need is Folder Redirection and (possibly) Roaming User Profiles.
 See <https://learn.microsoft.com/en-us/windows-server/storage/folder-redirection/deploy-roaming-user-profiles> (on [argive.org](https://web.archive.org/web/20251104014025/https://learn.microsoft.com/en-us/windows-server/storage/folder-redirection/deploy-roaming-user-profiles)).
 
+# Common Group Policies
+
+Search for the specific path - such as `HideFirstRunExperience` at <https://gpsearch.azurewebsites.net/#15108>.
+
+Copy from `C:\Windows\PolicyDefinitions` to create `C:\Windows\SYSVOL\domain\Policies`.
+
+Edge:
+- https://learn.microsoft.com/en-us/deployedge/configure-microsoft-edge#1-download-and-install-the-microsoft-edge-administrative-template
+- https://learn.microsoft.com/en-us/troubleshoot/windows-client/group-policy/create-and-manage-central-store
+- https://www.microsoft.com/download/details.aspx?id=106254
+
+Google Chrome:
+- https://chromeenterprise.google/download/#chrome-browser-policies
+- https://chromeenterprise.google/download/?modal-id=download-chrome#management-download
+- https://dl.google.com/dl/edgedl/chrome/policy/policy_templates.zip
+
+Brave:
+- https://support.brave.app/hc/en-us/articles/360039248271-Group-Policy
+- https://brave-browser-downloads.s3.brave.com/latest/policy_templates.zip
+
 ## Start Menu: Pinned Items
 
 https://learn.microsoft.com/en-us/windows/configuration/start/layout?tabs=intune-10%2Cgpo-11&pivots=windows-11
