@@ -30,7 +30,7 @@ New-SmbMapping -LocalPath G: -RemotePath \\fs1.bnna.net\Thing-Share -TcpPort 445
 The **Home Folder** / Home Directory setting is NOT what you think - it's a legacy environment setting that has no affect other than creating the directory with the correct permissions on first login or so. See <https://serverfault.com/a/984233/93930>.
 
 What you need is Folder Redirection and (possibly) Roaming User Profiles.
-See <https://learn.microsoft.com/en-us/windows-server/storage/folder-redirection/deploy-roaming-user-profiles>.
+See <https://learn.microsoft.com/en-us/windows-server/storage/folder-redirection/deploy-roaming-user-profiles> (on [argive.org](https://web.archive.org/web/20251104014025/https://learn.microsoft.com/en-us/windows-server/storage/folder-redirection/deploy-roaming-user-profiles)).
 
 ## Start Menu: Pinned Items
 
