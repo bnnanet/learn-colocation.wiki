@@ -1,3 +1,18 @@
+# Naming Guidelines
+
+- **Forest**
+  - a domain name that you own
+  - either `ad.example.com` (if you own and use example.com)
+  - or `example.net` (if you own but don't use example.net)
+- **Domain Controllers**
+  - `DC01`, `DC02`, etc
+  - `dc01.ad.example.com`
+- Remote Desktop Servers
+  - `RDS01`, `RDS02`, etc
+  - `rds01.ad.example.com`
+
+See also <https://serverfault.com/questions/76715/windows-active-directory-naming-best-practices>.
+
 # Create Users from CSV
 
 ```pwsh
