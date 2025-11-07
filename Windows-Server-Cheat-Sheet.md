@@ -47,6 +47,34 @@ The **Home Folder** / Home Directory setting is NOT what you think - it's a lega
 What you need is Folder Redirection and (possibly) Roaming User Profiles.
 See <https://learn.microsoft.com/en-us/windows-server/storage/folder-redirection/deploy-roaming-user-profiles> (on [archive.org](https://web.archive.org/web/20251104014025/https://learn.microsoft.com/en-us/windows-server/storage/folder-redirection/deploy-roaming-user-profiles)).
 
+# How to Resize the OS Partition
+
+## Disable Recovery Agent:
+
+```pwsh
+# 
+reagentc /disable
+```
+
+## Option A: Remove the Recovery Partition
+
+If things are so bad that you need the Recovery Partition, you're probably just going to reinstall and copy over important files and redo important config.
+
+- Remove via Server Manager > Local > Disk Manager
+
+
+## Option B: Move the Recovery Partition
+
+- Backup
+- Delete
+- Create New
+- Restore
+- Re-enable Recovery Agent
+
+See <https://superuser.com/a/1596291>.
+
+Remove 
+
 # Common Group Policies
 
 Search for the specific path - such as `HideFirstRunExperience` at <https://gpsearch.azurewebsites.net/#15108>.
