@@ -18,6 +18,7 @@ dcpromo.exe /unattend /NewDomain:forest /ReplicaOrNewDomain:Domain /NewDomainDNS
 ```pwsh
 Install-WindowsFeature -Name AD-Domain-Services -IncludeAllSubFeature -IncludeManagementTools
 Get-Command -Module ADDSDeployment
+Get-Help Install-ADDSForest
 ```
 
 ```pwsh
