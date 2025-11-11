@@ -23,9 +23,6 @@ Assuming `ad.example.com`
    ```
 7. OPTION B - Full component install
    ```pwsh
-   ```
-8. Install RDS Licensing Server via Server Manager
-   ```pwsh
    Install-WindowsFeature -Name AD-Domain-Services -IncludeAllSubFeature -IncludeManagementTools
    Get-Command -Module ADDSDeployment
    Get-Help Install-ADDSForest
@@ -34,6 +31,7 @@ Assuming `ad.example.com`
    $domain = ad.example.com
    Install-ADDSForest -DomainName $domain
    ```
+8. Install RDS Licensing Server via Server Manager
    ```pwsh
    Install-WindowsFeature RDS-Licensing –IncludeAllSubFeature -IncludeManagementTools
    ```
