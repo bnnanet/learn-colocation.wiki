@@ -31,3 +31,8 @@ Install-ADDSForest -DomainName $domain
 ```pwsh
 Install-WindowsFeature RDS-Licensing –IncludeAllSubFeature -IncludeManagementTools
 ```
+
+```pwsh
+curl.exe -L -o wac.exe https://aka.ms/WACdownload
+.\wac.exe
+```
