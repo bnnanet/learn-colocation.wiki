@@ -40,6 +40,15 @@ $cred = New-Object System.Management.Automation.PSCredential('username', $pass)
 New-SmbMapping -LocalPath G: -RemotePath \\fs1.bnna.net\Thing-Share -TcpPort 44580 -Persistent $true -Credential $cred
 ```
 
+# Remap User Directories
+
+Here's the simple breakdown:
+
+- **Roaming Profiles** are offline-first. They sync at sign on and sign off.
+- **Redirected Folders** are online-first. They read and write to the network.
+- **Offline Files** can be used to put a best-effort write-through cache on top of Redirected Folders (or any network share)
+- **Home Directory** is where you get dropped in PowerShell. TODO: how to make this the same as the roaming profile?
+
 # Remap Users Folder
 
 The **Home Folder** / Home Directory setting is NOT what you think - it's a legacy environment setting that has no affect other than creating the directory with the correct permissions on first login or so. See <https://serverfault.com/a/984233/93930>.
