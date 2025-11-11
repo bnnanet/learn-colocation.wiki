@@ -19,7 +19,12 @@ Assuming `ad.example.com`
       $pass = "CHANGE ME HERE"
    $domain = "ad.example.com"
    $adlevel = 10
-   dcpromo.exe /unattend /NewDomain:forest /ReplicaOrNewDomain:Domain /NewDomainDNSName:"$domain" /DomainLevel:"$adlevel" /ForestLevel:"$adlevel" /SafeModeAdminPassword:"$pass" /RebootOnSuccess
+   dcpromo.exe /unattend `
+      /NewDomain:forest /ReplicaOrNewDomain:Domain `
+      /NewDomainDNSName:"$domain" `
+      /DomainLevel:"$adlevel" /ForestLevel:"$adlevel" `
+      /SafeModeAdminPassword:"$pass" `
+      /RebootOnSuccess:Yes
    ```
 7. OPTION B - Full component install
    ```pwsh
