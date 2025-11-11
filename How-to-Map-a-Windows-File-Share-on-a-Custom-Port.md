@@ -1,3 +1,5 @@
+This only works on Windows 11+ or Windows Server 2025+
+
 ```pwsh
 # 1. Read masked password
 $pass = (Read-Host 'Network Shares Password' -AsSecureString)
