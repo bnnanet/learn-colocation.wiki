@@ -6,6 +6,8 @@ The container URLs look like:
 - http://download.proxmox.com/images/system/debian-13-standard_13.1-2_amd64.tar.zst
 - http://download.proxmox.com/images/system/ubuntu-24.04-standard_24.04-2_amd64.tar.zst
 
+Note: Browser are BLOCKED.
+
 The list of Proxmox container template images is obtained from URLs such as:
 
 - https://releases.turnkeylinux.org/pve/aplinfo.dat
