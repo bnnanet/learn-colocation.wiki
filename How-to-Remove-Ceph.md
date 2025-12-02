@@ -1,8 +1,9 @@
-1. Migrate any Disks, TPM, or EFI off of Ceph
+1. ALL Nodes: Migrate any Disks, TPM, or EFI off of Ceph
   - note: shutdown the instance first if you get an error migrating EFI or TPM to a different storage type
-2. Unmount any and all CephFS instances on ALL nodes
+2. Remove all `rdb` and `ceph` references from `/etc/pve/storage.cfg`
+3. ALL Nodes: Unmount any and all CephFS instances on ALL nodes
   - ex: `/mnt/pve/cephfs0`
-3. ALL Nodes: Stop and disable all Monitors, then Managers, then MDS, then OSDs
+4. ALL Nodes: Stop and disable all Monitors, then Managers, then MDS, then OSDs
    ```sh
    # stop all
    systemctl stop ceph-mon.target
@@ -18,9 +19,10 @@
    systemctl disable ceph-mds.target
    systemctl disable ceph-osd.target
    # to be sure
+   rm -rf /etc/systemd/system/multi-user.target.wants/ceph*
    rm -rf /etc/systemd/system/ceph*
    ```
-4. Remove all config and packages
+5. Remove all config and packages
    ```sh
    # remove all data & config
    pveceph purge
