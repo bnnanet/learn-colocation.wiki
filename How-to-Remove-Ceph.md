@@ -1,0 +1,38 @@
+1. Migrate any Disks, TPM, or EFI off of Ceph
+  - note: shutdown the instance first if you get an error migrating EFI or TPM to a different storage type
+2. Unmount any and all CephFS instances on ALL nodes
+  - ex: `/mnt/pve/cephfs0`
+3. ALL Nodes: Stop and disable all Monitors, then Managers, then MDS, then OSDs
+   ```sh
+   # stop all
+   systemctl stop ceph-mon.target
+   systemctl stop ceph-mgr.target
+   systemctl stop ceph-mds.target
+   systemctl stop ceph-osd.target
+   # to be sure
+   killall -9 ceph-mon ceph-mgr ceph-mds
+
+   # disable all (won't start again on startup)
+   systemctl disable ceph-mon.target
+   systemctl disable ceph-mgr.target
+   systemctl disable ceph-mds.target
+   systemctl disable ceph-osd.target
+   # to be sure
+   rm -rf /etc/systemd/system/ceph*
+   ```
+4. Remove all config and packages
+   ```sh
+   # remove all data & config
+   pveceph purge
+   # to be sure
+   rm -rf /var/lib/ceph/mon/  /var/lib/ceph/mgr/  /var/lib/ceph/mds/
+   rm -rf /etc/ceph/*
+   rm -rf /etc/pve/ceph.conf
+   rm -rf /etc/pve/priv/ceph.*
+
+   # uninstall all packages
+   apt-get purge -y ceph-mon ceph-osd ceph-mgr ceph-mds
+   apt-get purge -y ceph-base ceph-mgr-modules-core
+   ```
+
+See also: https://forum.proxmox.com/threads/removing-ceph-completely.62818/post-604868
