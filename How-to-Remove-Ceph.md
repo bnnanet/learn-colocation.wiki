@@ -10,6 +10,7 @@
    systemctl stop ceph-mgr.target
    systemctl stop ceph-mds.target
    systemctl stop ceph-osd.target
+   systemctl stop rbdmap
    # to be sure
    killall -9 ceph-mon ceph-mgr ceph-mds
 
@@ -18,6 +19,7 @@
    systemctl disable ceph-mgr.target
    systemctl disable ceph-mds.target
    systemctl disable ceph-osd.target
+   systemctl disable rbdmap
    # to be sure
    rm -rf /etc/systemd/system/multi-user.target.wants/ceph*
    rm -rf /etc/systemd/system/ceph*
