@@ -14,6 +14,17 @@
    - Select the _Defaults_ button
    - You may have to reboot and clear the PERC RAID controller and each drive
 
+## BIOS Update
+
+- Download the EFI https://www.dell.com/support/product-details/en-us/product/poweredge-r630/drivers
+  - Copy to FAT32 MBR USB drive 
+- Put BIOS in EFI mode
+- F11 to BIOS Boot Menu
+- One-shot EFI
+- Boot form file
+  - Select USB, EFI
+- Continue BIOS update
+
 ## Troubleshooting
 
 ### Lifecycle Controller Boot Loop
