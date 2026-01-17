@@ -103,7 +103,7 @@ sudo sh /media/ubuntu/Rx30-USB/Network_Firmware_40NTK_LN_19.5.12_A00.BIN
 
 ### BIOS
 
-2.19.0 (Mar 2024) is the latest as of Jan 2025
+2.19.0 (Mar 2024) is the latest as of Jan 2026
 
 - Download the EFI https://www.dell.com/support/product-details/en-us/product/poweredge-r630/drivers
   - Copy to FAT32 MBR USB drive
@@ -116,7 +116,7 @@ sudo sh /media/ubuntu/Rx30-USB/Network_Firmware_40NTK_LN_19.5.12_A00.BIN
 
 ### iDRAC
 
-2.86.86.86, A00 (Apr 2024) is the latest as of Jan 2025.
+2.86.86.86, A00 (Apr 2024) is the latest as of Jan 2026.
 
 - Download from https://www.dell.com/support/product-details/en-us/product/poweredge-r630/drivers
   - Copy to FAT32 MBR USB drive
