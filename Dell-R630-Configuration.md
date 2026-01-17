@@ -60,6 +60,14 @@ sudo sh /media/ubuntu/Rx30-USB/Network_Firmware_40NTK_LN_19.5.12_A00.BIN
 - Create and Boot an Ubuntu 24.04 LTS Boot USB
 - `sudo sh /media/ubuntu/MY_USB/iDRAC-with-Lifecycle-Controller_Firmware_xxxx_xxxx_2.yy.yy.yy_aaa.BIN`
 
+### PERC H730
+
+- Download from https://www.dell.com/support/product-details/en-us/product/poweredge-r630/drivers
+  - Copy to FAT32 MBR USB drive
+- Create and Boot an Ubuntu 24.04 LTS Boot USB
+- `sudo sh /media/ubuntu/MY_USB/SAS-RAID_Firmware_xxxxx_xx_yy.y.y.yyyy_AAA_00.BIN`
+
+
 ### Intel Nic
 
 Intel NIC Family Version 19.5.0 (Feb 2020) Firmware for I350, I354, X520, X540, and X550 adapters
