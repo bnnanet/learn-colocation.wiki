@@ -32,7 +32,7 @@
 2.19.0 (Mar 2024) is the latest as of Jan 2025
 
 - Download the EFI https://www.dell.com/support/product-details/en-us/product/poweredge-r630/drivers
-  - Copy to FAT32 MBR USB drive 
+  - Copy to FAT32 MBR USB drive
 - Put BIOS in EFI mode
 - F11 to BIOS Boot Menu
 - One-shot EFI
@@ -44,7 +44,10 @@
 
 2.86.86.86, A00 (Apr 2024) is the latest as of Jan 2025.
 
-https://www.dell.com/support/product-details/en-us/product/poweredge-r630/drivers
+- Download from https://www.dell.com/support/product-details/en-us/product/poweredge-r630/drivers
+  - Copy to FAT32 MBR USB drive
+- Create and Boot an Ubuntu 24.04 LTS Boot USB
+- `sudo sh /media/ubuntu/MY_USB/iDRAC-with-Lifecycle-Controller_Firmware_xxxx_xxxx_2.yy.yy.yy_aaa.BIN`
 
 ### Intel Nic
 
