@@ -14,7 +14,9 @@
    - Select the _Defaults_ button
    - You may have to reboot and clear the PERC RAID controller and each drive
 
-## BIOS Update
+## Firmware Updates
+
+### BIOS
 
 2.19.0 (Mar 2024) is the latest as of Jan 2025
 
@@ -26,6 +28,16 @@
 - Boot form file
   - Select USB, EFI
 - Continue BIOS update
+
+### iDRAC
+
+2.86.86.86, A00 (Apr 2024) is the latest as of Jan 2025.
+
+https://www.dell.com/support/product-details/en-us/product/poweredge-r630/drivers
+
+### Intel Nic
+
+Intel NIC Family Version 19.5.0 (Feb 2020) Firmware for I350, I354, X520, X540, and X550 adapters
 
 ## Troubleshooting
 
