@@ -41,6 +41,8 @@ B1 and A1 are clearly labeled.
 
 1. F2 to enter System Settings
 2. System BIOS
+3. Processor Settings
+   - Dell Controlled Turbo: Enabled
 3. Boot Settings
    - Boot Mode: UEFI
    - Boot Sequence Retry: Disabled
@@ -66,14 +68,6 @@ B1 and A1 are clearly labeled.
 8. Miscellaneous Settings
    - F1/F2 Prompt on Error: Disabled
    - In-Sytem Characterization: Enabled
-
-### Performance Mode
-
-1. F2 to enter System Settings
-2. System BIOS
-3. Processor Settings
-   - Dell Controlled Turbo: Enabled
-4. 
 
 ### PERC to HBA
 
