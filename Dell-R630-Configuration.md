@@ -27,6 +27,10 @@
 
 ## Firmware Updates
 
+All of the `.bin` updates should be possible from an Ubuntu 24.04 LTS live boot disc.
+
+The BIOS can also be updated from the self-booting file.
+
 ### BIOS
 
 2.19.0 (Mar 2024) is the latest as of Jan 2025
