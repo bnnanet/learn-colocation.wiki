@@ -39,11 +39,41 @@ B1 and A1 are clearly labeled.
 
 ## Performance for Proxmox
 
+1. F2 to enter System Settings
+2. System BIOS
+3. Boot Settings
+   - Boot Mode: UEFI
+   - Boot Sequence Retry: Disabled
+   - UEFI Boot Settings
+   - Uncheck PXE
+4. Network Settings
+   - PXE DeviceX: Disabled
+5. Integrated Devices
+   - OS Watchdog Timer: Enabled
+   - Slot Bifurcation: (if needed for PCIe cards)
+6. Profile Settings
+   - **Sytem Profile: Performance**
+   - or Custom
+     - CPU Power Management: Max
+     - Memory Frequency: Max
+     - Turbo Boost: Enabled
+     - Energy Efficient Turbo: (if desired)
+     - C1E: (if desired) (processors can idle)
+     - C States: Disabled (don't allow underclocking, except for idle)
+     - Energy Efficiency Policy: Performance
+7. System Security
+   - AC Power Recovery Delay: Random
+8. Miscellaneous Settings
+   - F1/F2 Prompt on Error: Disabled
+   - In-Sytem Characterization: Enabled
+
 ### Performance Mode
 
 1. F2 to enter System Settings
 2. System BIOS
-3. 
+3. Processor Settings
+   - Dell Controlled Turbo: Enabled
+4. 
 
 ### PERC to HBA
 
