@@ -1,8 +1,31 @@
+## RAM Population
+
+In general:
+- fill all of the white tabs first
+- then black
+- then green
+
+That will interleave channels (meaning you use more channels for better performance).
+
+If you can't fill a color completely, try this:
+ 
+> For a server with only two memory modules per channel populated, the following slots must be populated for a specific channel.
+>   A1 & A3 
+> With four memory module,
+>   (A1, A3) & (B1, B3)
+> With eight memory module,
+>   (A1, A3, B1, B3) & (A2, A4, B2, B4)
+
+B1 and A1 are clearly labeled.
+
+- A refers to the primary CPU Socket
+- B refers to the secondary CPU socket
+
 ## Reset Configs
 
 0. If necessary set jumper documented under case to reset BIOS / iDRAC if necessary \
    (or remove the coin cell battery near RAM slot B11, across from the PERC for a few minutes)
-1. F2 to enter system BIOS
+1. F2 to enter System Settings
 2. System BIOS
    - tab over to the _Default_ button
    - _Finish_, confirm
@@ -14,7 +37,15 @@
    - Select the _Defaults_ button
    - You may have to reboot and clear the PERC RAID controller and each drive
 
-## PERC to HBA
+## Performance for Proxmox
+
+### Performance Mode
+
+1. F2 to enter System Settings
+2. System BIOS
+3. 
+
+### PERC to HBA
 
 - F2 for System Settings
 - Device Settings
