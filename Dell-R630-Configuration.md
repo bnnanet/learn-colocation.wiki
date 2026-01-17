@@ -16,6 +16,8 @@
 
 ## BIOS Update
 
+2.19.0 (Mar 2024) is the latest as of Jan 2025
+
 - Download the EFI https://www.dell.com/support/product-details/en-us/product/poweredge-r630/drivers
   - Copy to FAT32 MBR USB drive 
 - Put BIOS in EFI mode
