@@ -31,6 +31,13 @@ All of the `.bin` updates should be possible from an Ubuntu 24.04 LTS live boot 
 
 The BIOS can also be updated from the self-booting file.
 
+```sh
+sudo sh /media/ubuntu/Rx30-USB/BIOS_KM6P8_LN64_2.19.0.BIN
+sudo sh /media/ubuntu/Rx30-USB/iDRAC-with-Lifecycle-Controller_Firmware_VWF72_LN64_2.86.86.86_A00.BIN
+sudo sh /media/ubuntu/Rx30-USB/SAS-RAID_Firmware_700GG_LN_25.5.9.0001_A17_01.BIN
+sudo sh /media/ubuntu/Rx30-USB/Network_Firmware_40NTK_LN_19.5.12_A00.BIN
+```
+
 ### BIOS
 
 2.19.0 (Mar 2024) is the latest as of Jan 2025
