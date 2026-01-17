@@ -1,4 +1,4 @@
-## Reset
+## Reset Configs
 
 0. If necessary set jumper documented under case to reset BIOS / iDRAC if necessary \
    (or remove the coin cell battery near RAM slot B11, across from the PERC for a few minutes)
@@ -13,6 +13,17 @@
    - Go into each device
    - Select the _Defaults_ button
    - You may have to reboot and clear the PERC RAID controller and each drive
+
+## PERC to HBA
+
+- F2 for System Settings
+- Device Settings
+- PERC
+- Controller Management
+- Advanced Controller Management
+- Set Factory Defaults
+- Switch to HBA Mode
+  - OK
 
 ## Firmware Updates
 
