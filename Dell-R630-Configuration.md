@@ -77,7 +77,8 @@ B1 and A1 are clearly labeled.
 - Controller Management
 - Advanced Controller Management
 - Set Factory Defaults
-- Switch to HBA Mode
+- You **MUST REBOOT**
+- Switch to HBA Mode (**NO EFFECT** if Factory Defaults have been reset in this session)
   - OK
 
 ## Firmware Updates
