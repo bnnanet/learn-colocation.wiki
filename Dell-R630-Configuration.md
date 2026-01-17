@@ -37,7 +37,7 @@ B1 and A1 are clearly labeled.
    - Select the _Defaults_ button
    - You may have to reboot and clear the PERC RAID controller and each drive
 
-## Performance for Proxmox
+### Performance for Proxmox
 
 1. F2 to enter System Settings
 2. System BIOS
@@ -68,6 +68,13 @@ B1 and A1 are clearly labeled.
 8. Miscellaneous Settings
    - F1/F2 Prompt on Error: Disabled
    - In-Sytem Characterization: Enabled
+
+### iDRAC Settings
+
+2. Thermal
+   - Thermal Profile: Maximum Performance
+3. User Configuration
+   - Change Password
 
 ### PERC to HBA
 
