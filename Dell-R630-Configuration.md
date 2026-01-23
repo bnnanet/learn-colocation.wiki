@@ -150,6 +150,14 @@ sudo sh /media/ubuntu/Rx30-USB/Network_Firmware_40NTK_LN_19.5.12_A00.BIN
 
 Intel NIC Family Version 19.5.0 (Feb 2020) Firmware for I350, I354, X520, X540, and X550 adapters
 
+### Intel / Solidgm SSD
+
+https://github.com/bnnanet/learn-colocation/wiki/Intel-DC---Solidigm-Datacenter-SSD-Firmware-Update
+
+1. Download `sst` install deb
+2. Create and Boot an Ubuntu 24.04 LTS Boot USB
+3. `sudo dpkg -i sst-xxxx.deb; sst show -ssd; sst load -ssd 0`
+
 ## Troubleshooting
 
 ### Lifecycle Controller Boot Loop
