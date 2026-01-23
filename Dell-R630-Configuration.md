@@ -23,6 +23,8 @@ B1 and A1 are clearly labeled.
 
 ## Reset Configs
 
+**IMPORTANT**: The Lifecycle Controller's "Repurpose or Retire" does **NOT** reset all of the controllers.
+
 0. If necessary set jumper documented under case to reset BIOS / iDRAC if necessary \
    (or remove the coin cell battery near RAM slot B11, across from the PERC for a few minutes)
 1. F2 to enter System Settings
