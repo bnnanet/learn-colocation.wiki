@@ -1,8 +1,12 @@
 Solidigm Storage Tool SST
 
-- https://www.solidigm.com/support-page/drivers-downloads/ka-00085.html
-- https://sdmsdfwdriver.blob.core.windows.net/files/kba-gcc/drivers-downloads/ka-00085/sst--2-7/sst-cli-linux-deb--2-7.zip
-- sst_2.7.337-0_amd64.deb
+Solidigm bought Intel's SSD division and they maintain the "Intel Solid State Drive Toolbox" as `sst`. It's the same toolset with different branding, but works for the older drives just fine.
+
+- KB Article: https://www.solidigm.com/support-page/drivers-downloads/ka-00085.html
+- Firmware Tool Download: https://sdmsdfwdriver.blob.core.windows.net/files/kba-gcc/drivers-downloads/ka-00085/sst--2-7/sst-cli-linux-deb--2-7.zip
+- Manual: https://sdmsdfwdriver.blob.core.windows.net/files/kba-gcc/drivers-downloads/ka-00085/sst--2-7/solidigm-storage-tool-user-guide-727329-017us.pdf
+- Installer: sst_2.7.337-0_amd64.deb
+- Command: `sst`
 
 ## Install Intel / Solidigm SST
 
