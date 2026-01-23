@@ -71,6 +71,19 @@ B1 and A1 are clearly labeled.
 
 ### iDRAC Settings
 
+1. Network
+   - DNS DRAC Name: idrac-r620-1
+   - Static DNS Domain Name: lab1.example.com, i.lab1.localdomain
+   - Static IP Address: 10.10.0.31
+   - 
+2. Alerts
+   - Community String: <random for security, same across group of servers>
+3. iDRAC Settings
+   - Set LCD Message: User-Defined String
+   - User-Defined String: Tardigrade-2
+   - Enable Virtual Console Indication
+4. Lifecycle Controller
+   - Lifecycle Controller: Disabled
 2. Thermal
    - Thermal Profile: Maximum Performance
 3. User Configuration
