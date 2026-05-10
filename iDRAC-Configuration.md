@@ -16,7 +16,9 @@ racadm get iDRAC.Users.2.UserName
 racadm set iDRAC.Users.2.Password "Super Secret"
 ```
 
-# Disable the iDRAC Host Header Check (so that you can proxy it)
+# Disable the iDRAC Host Header Check
+
+So that you can proxy it from alternate hostnames.
 
 ```sh
 racadm set idrac.webserver.HostHeaderCheck 0
